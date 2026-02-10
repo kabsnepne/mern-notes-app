@@ -1,5 +1,5 @@
 import express from "express";
-import { createNote, deleteNote, getAllNotes, updateNote } from "../../controllers/noteControllers.js";
+import { createNote, deleteNote, getAllNotes, updateNote } from "../controllers/noteControllers.js";
 
 const router = express.Router()
 
